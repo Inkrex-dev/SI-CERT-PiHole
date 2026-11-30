@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-11-29 06:50:15 UTC
+# Updated: 2026-11-30 07:34:12 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -349,6 +349,7 @@ billingfailed.digital
 billingsmanager.buffalocuboidzx10g.com
 bin-si.com
 bintesa-go.com
+bintesa-in.com
 bisnmsx.com
 bit-si.lat
 bitbox.firmwares.life
@@ -399,6 +400,7 @@ bolha-si.in88654356.com
 bolha-si.in929191737.com
 bolha.28771.sale
 bolha.3ds-pay.site
+bolha.4093039.info
 bolha.512885.click
 bolha.6352.click
 bolha.961015.click
@@ -594,6 +596,7 @@ bolha.z-secure.cfd
 booking-com.property-07563.homes
 booking-hotel-reservation.cfd
 booking-pre-approved384226-ap372541028.hotel-share-5bhd4e.online
+booking-reservation-confirmation-id-4889691.com
 booking.938472.store
 booking.confirmation-id089172.com
 booking.confirmation-id88182.com
@@ -1143,6 +1146,7 @@ gls-group.389154.com
 gls-group.389159.com
 gls-group.4093039.info
 gls-group.411818.click
+gls-group.419992.help
 gls-group.421021.info
 gls-group.485729934.cfd
 gls-group.491021.si
@@ -2007,6 +2011,7 @@ mixaeronautics.com
 mkbm365.com
 mklik-nlb-rs.info
 mlcrosoft.si
+mobilecryptowallet.net
 mobilenlbid.com
 mobilenlbsid.com
 mobilenlbsida.com
@@ -2640,6 +2645,7 @@ praxis-fuer-energiemedizin.ch
 premanteamqualools.asesolu.com
 prensaksesuar.com
 preserver.www.silverband.skynews.ecoextracta.com
+prestayguestinfo.com
 prestitiartigiani.it
 preveriti-otp.cfd
 preverjanje-nlb-pay-access-id74556233641977079964.groupsorlink.com
