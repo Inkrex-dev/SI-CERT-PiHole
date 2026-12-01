@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-11-30 07:34:12 UTC
+# Updated: 2026-12-01 15:27:47 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -37,6 +37,7 @@
 192.3.255.144
 192.3.255.176
 1badd62ad5f1da6539730016754b1110.divinestore.it
+1cftventures.com
 1tan.casebin.at
 1uweb.info
 1xpronet.com
@@ -80,6 +81,7 @@
 51.195.123.107
 51guzheng.net
 54f2505a860ba863a39cef389d9b88c4.quantibright.com
+5b8b46f5.kindernaehset.de
 5nphqn.troubleyn.com
 5th-elementagency.com
 5tvne9bvz6jbues.zl.ge
@@ -350,6 +352,7 @@ billingsmanager.buffalocuboidzx10g.com
 bin-si.com
 bintesa-go.com
 bintesa-in.com
+bintesa-sg.com
 bisnmsx.com
 bit-si.lat
 bitbox.firmwares.life
@@ -416,6 +419,7 @@ bolha.brez-skrbi.cfd
 bolha.brez-skrbi.co
 bolha.brez-skrbi.com
 bolha.brez-skrbi.cyou
+bolha.brez-skrbi.me
 bolha.brez-skrbi.online
 bolha.brez-skrbi.rest
 bolha.brez-skrbi.sbs
@@ -659,6 +663,7 @@ cebigh.com
 celemaifrumoasecarti.ro
 celsius-recreate.com
 centrodesgios.sviluppo.host
+cerkljanskovid.top
 cert-dora.com
 cert-zascita.com
 cert-zvop.com
@@ -692,6 +697,7 @@ clippingpathmission.com
 clk.pvnsolutions.com
 cllick.xyz
 clndocs.space
+cloudflare-ipfs.com
 cloudserver85.com
 clt1667884.benchurl.com
 clubdelllarguet.es
@@ -845,6 +851,7 @@ dmsneb.com
 dnkpos.ink
 doamienin-serve.pilzschule-nordwest.de
 doc-previewonline-76282-10286275ghfkwai.online
+doclrs.app
 docs-center.es
 docsfilefolders.horizonex.org
 documentation.contains.life
@@ -896,6 +903,7 @@ dpd.si-com.xyz
 dpd.ureceiveu.com
 dpldteam.click
 dqkxhrpnhosnfrh9.ays9ujizq.su
+drawbridge.rcainmobiliaria.com.ar
 drenchedinlove.com
 drinkingwithangelika.com
 dripl.ink
@@ -1509,6 +1517,7 @@ greenbuddes.eu
 greenleafaccounting.net
 grimecoin.io
 groupepotentielillimite.com
+growverity.com
 grupocas.com.br
 grupocedva.mx
 grupomiracle.com
@@ -1683,6 +1692,7 @@ ikkakzqtlwawmq.gooddonkey.org
 imacpoint.id
 imakkata.pe
 imbitay.pe
+imediatips.com
 img2.leadong-edm.com
 importadoralobos.com
 imsagentes.pe
@@ -1705,6 +1715,7 @@ infurhsbe.online
 ingenesis.es
 inkamerch.pe
 inkbm.com
+inlethold.rcainmobiliaria.com.ar
 innovation.becoming-group.com
 inobra.ar
 inproseal.pe
@@ -1785,6 +1796,7 @@ kaambadaycare.com
 kalsiembas.io
 kandesanwoti.wildflowerwritings.de
 kareto.store
+kargoekspres.kargoekspres-onlinedostava.click
 kargolar.net
 karoowebz.ir
 kaucsb0lszvzobzx.gt-industries.com
@@ -1976,6 +1988,7 @@ mdtile.ca
 mdw-flamingo.de
 me-nlb-banka.com
 media-mail.com
+mehanizem-pooblascenja.comprarimoveisnaflorida.com
 mejoutai.builders
 mellavi.cl
 memberntfx.com
@@ -2101,6 +2114,7 @@ myweeteepee.co.uk
 n-ickel.com
 n-lb.com
 nailstrip.co.uk
+nanosstraza.top
 napvibe.com
 nazatec.pe
 nbbrail.co.uk
@@ -2278,8 +2292,6 @@ online.computation1.click
 online.otpbankaid.digital
 online.settings.world
 online.sustains.world
-online_srevice-alexdamayok569043.codeanyapp.com
-onlinedashboard-securedlognow.codeanyapp.com
 onlines-otp.mojawebka.eu
 onyxhealthplus.com
 oo2w7buimfxzsiiqxosei5gjiux4k4c2qwutebaiastbhhvretjq.0x0.io.vn
@@ -2631,6 +2643,7 @@ postojna-cave.pro
 postservice.info
 postsinews.top
 postslovenija.top
+postysi.online
 posyer-qy.top
 posyer-rs.top
 potrditev-podatkov.com
@@ -2652,6 +2665,7 @@ preverjanje-nlb-pay-access-id74556233641977079964.groupsorlink.com
 preverjanje-nlb-pay-access-id86335496306965895494.groupsorlink.com
 preverjanje.pro
 preverjanjeotp.com
+preview.marinesmarvel.com
 prijaja.ddns.cam
 prijava-nlb.online
 prijava-nlbracun.com
@@ -2698,6 +2712,7 @@ pub-ac68e5ertdtfemm-jp.gs
 pub-gtx234ty57t7ygty8g66fgh756758h7h-com.li
 pugetsoundaikikai.org
 pull.gaistaicrai.digital
+pulsewallet.org
 purchasing.cu.ma
 purexwror.us
 pwallsolutions.co.za
@@ -2832,11 +2847,9 @@ server.crisanalitica.com
 server.ronrol.com
 server.www.portload.aljazeera.ecoextracta.com
 serverxs4all.com
-service-secured-caitlinaloisio91163387.codeanyapp.com
 service.oden-tool.com
 service2w2n8428update-nlb.hier-im-netz.de
 serviceportal-1qmrqsnkt0.edgeone.app
-servico-secured2-caitlinaloisio91163387.codeanyapp.com
 servidorsaj.com.br
 servnetflix.com
 servwebintlaccmaudwabdus.sabdabsjajaskn10.biz.id
@@ -3073,6 +3086,7 @@ tls.idealdxb.ae
 tls.tc
 tlsn.io
 to.getsavyy.com
+tocka-akreditacije.eloimoveisdeescritorio.com.br
 tolminbeacon.pro
 tomdesign.si
 tomimarkets.net
@@ -3265,12 +3279,10 @@ winhotels.jooyiopai.enterprises
 wintheiser.stjohnsbloxwich.org.uk
 wixes.life
 wixx-665b6ce4317e3.spiggly.co.uk
-wiz-nethelpteamt960430.codeanyapp.com
 wj.edrfgud.com
 wjd206eko.hier-im-netz.de
 wjsco.ir
 wooclwkhop.online
-wordpress-purple-animal-carlossjose71590119.codeanyapp.com
 worksheet-projectdocuments-mc3lt.mariner-it.com
 worpcknnel.cfd
 woundsunwrapped.com
@@ -3325,6 +3337,7 @@ www.geea.sk
 www.gimmickfactory.com
 www.govsi.asia
 www.govsi.bond
+www.grokultraai.com
 www.help-account-verifyy.click
 www.help-verify-account.click
 www.hirumalaichemical.info
@@ -3379,6 +3392,7 @@ www.revues-ufhb-ci.org
 www.rtmoto.pl
 www.setupnow.sbs
 www.sgipanama.com
+www.shonhawtrade.com
 www.siraji.tn
 www.skb-fnc.com
 www.smartrecommendfastdevice.autos
