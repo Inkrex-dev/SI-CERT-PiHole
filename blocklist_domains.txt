@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-01 15:27:47 UTC
+# Updated: 2026-12-02 21:03:47 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -280,6 +280,7 @@ authenica-session-connes-cvxcx.surge.s
 authenticate-secure-id-f675a3d1-f7df-4f35-85dd-964e6.appwrite.network
 authline-checkappr0v.com.es
 auths.yctn-tw.com
+authsignsdocs.online
 autochallengeusario.vvvforum.eu
 autodiscover-exch09.0-111-70.biz
 autoredi.black.oregoninternetsales.com
@@ -352,6 +353,7 @@ billingsmanager.buffalocuboidzx10g.com
 bin-si.com
 bintesa-go.com
 bintesa-in.com
+bintesa-kp.com
 bintesa-sg.com
 bisnmsx.com
 bit-si.lat
@@ -533,6 +535,7 @@ bolha.order-id9247.shop
 bolha.order-si.com
 bolha.order-slo.com
 bolha.order-verify.click
+bolha.ordered-7639.com
 bolha.ordgmtr811.cfd
 bolha.pay-3d.site
 bolha.pay-3ds.site
@@ -578,6 +581,7 @@ bolha.receviedr.com
 bolha.recivefund.com
 bolha.recpay.top
 bolha.rest
+bolha.s1f3.com
 bolha.sellgoods2.com
 bolha.slo-group.com
 bolha.slo49510.com
@@ -602,6 +606,7 @@ booking-hotel-reservation.cfd
 booking-pre-approved384226-ap372541028.hotel-share-5bhd4e.online
 booking-reservation-confirmation-id-4889691.com
 booking.938472.store
+booking.bizimi3.com
 booking.confirmation-id089172.com
 booking.confirmation-id88182.com
 booking.guest-arrival-portal.com
@@ -2964,6 +2969,7 @@ speck-tripiex.de
 spk-lj.com
 spk-si.com
 spk-slo.com
+spkasse-lj.com
 spkibs.com
 sport-socks.co.uk
 spota-home.com
@@ -3157,7 +3163,9 @@ userswix-com-signin.ardebouw.com
 userswix-login-logincompname.mountainspavillaplaz.com
 userswix-signin-customer.micherocacace.com
 ustanovkasvai.ru
+utcovreseas.com
 uukrposhta.icu
+uvoz-izvoz-posta-si.bijelise.nl
 v2527cxwhd.quicktrustdesign.de
 v3.newsmailservice.de
 vadum.com.ar
@@ -3322,6 +3330,7 @@ www.dinalislam.com.bn
 www.downloadnationalrecommenddevice.autos
 www.effective-program-national-free.autos
 www.electronicshub.org
+www.eliteradar.tech
 www.ellencookephotography.com
 www.eloterjja.si
 www.eniclic.com
@@ -3409,6 +3418,7 @@ www.verifyemailnow.click
 www.ville.laval.qc.ca
 www.weldtrade.pl
 www.yy8qxt1k.com
+www.zaclystolna.name.ng
 www.zamek.ilza.pl
 www.zonalshare.com
 wyopz.maildelivered.email
