@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-04 00:42:41 UTC
+# Updated: 2026-12-05 07:06:02 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -1687,6 +1687,7 @@ icr24.support
 id21776.site
 id4828149ef88aa.knittingpals.org
 id8164.com
+id890206.com
 idaaaa013.me
 ideiapropaganda.com.br
 idoxsoft.com
@@ -1969,6 +1970,7 @@ manernagongsi.top
 mankewitz.de
 mappedimemoria.it
 margheritatpwf.bfarrival.com
+marinesmarvel.co
 markerlessar.com
 marketplacemedia.ubpages.com
 marktmagie.com
@@ -2225,6 +2227,7 @@ nlbmobilev.com
 nlbnlbklik-office.servemp3.com
 nlbpairhelper.com
 nlbpay-si.enh.life
+nlbs.ralvia.com
 nlbsi-pay.com
 nlbsi.com
 nlbslovenija.mobilenlbids.com
@@ -2660,6 +2663,7 @@ povracilo-stroskov.cc
 powerswiss.us
 powertracksystem.com
 ppao110093.zya.me
+pqca.carbories.eu
 pr-3549.tommeetippee.ppddev.co.uk
 pradhikar.org
 praxis-fuer-energiemedizin.ch
@@ -2768,7 +2772,6 @@ recovery-ledgersupport.com
 recovery.toddsurvey.com
 recsprht.educationkeeda.info
 redirect-secure.cc
-redirect-webmail-auth-0tesjs7sc02-login.page.gd
 redirect.forme.pacesheetmetal.co.uk
 rekona-auth.com
 rekona-varnost.com
@@ -3426,6 +3429,7 @@ www.zaclystolna.name.ng
 www.zamek.ilza.pl
 www.zonalshare.com
 wyopz.maildelivered.email
+x-com-login.diamond-flame.com
 x-express.ba-pik-dostavka.sbs
 x-express.bih-delivery.online
 x-express.bih-dostawka.sbs
