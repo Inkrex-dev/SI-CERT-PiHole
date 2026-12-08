@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-07 07:29:22 UTC
+# Updated: 2026-12-08 10:35:20 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -355,6 +355,7 @@ bintesa-go.com
 bintesa-in.com
 bintesa-kp.com
 bintesa-sg.com
+bintesa-v.com
 bisnmsx.com
 bit-si.lat
 bitbox.firmwares.life
@@ -426,6 +427,7 @@ bolha.brez-skrbi.online
 bolha.brez-skrbi.rest
 bolha.brez-skrbi.sbs
 bolha.brez-skrbi.space
+bolha.brez-skrbi.vip
 bolha.brez.skbri.com
 bolha.brezskby.top
 bolha.brezskrb.ink
@@ -600,8 +602,10 @@ bolha.verifycardl.com
 bolha.verifycardleu.com
 bolha.verifyll.xyz
 bolha.web-order374612.info
+bolha.whxxedu.com
 bolha.z-secure.cfd
 booking-com.property-07563.homes
+booking-confirmation301477app.online
 booking-hotel-reservation.cfd
 booking-pre-approved384226-ap372541028.hotel-share-5bhd4e.online
 booking-reservation-confirmation-id-4889691.com
@@ -735,6 +739,7 @@ contact.leveragers.click
 contact.necessarys.digital
 contacts.digitals.vu
 content.airpromo.com.br
+contractagreement42535788.t3.storage.dev
 controliumbt.com
 coolcat.website
 copba.org.ar
@@ -1706,6 +1711,7 @@ importadoralobos.com
 imsagentes.pe
 in-podjetje.com
 inaequo.es
+indivillas.com
 indosoft.dk
 infinitycast.in
 infinitypoolsuites.com
@@ -1902,7 +1908,6 @@ linkotpbanka.cfd
 links-mbank.cfd
 links-otpbank.cfd
 links.mbbank.cfd
-linkscan.io
 lions-lndustries.com
 lisboaadschool.com
 littletonlawnaeration.com
@@ -2094,6 +2099,7 @@ motorkarskydoupe.cz
 mountainstatesmdr.com
 mp-impianti.com
 mpazlinares.cl
+mqkpnt.cswd.org
 mrcltda.cl
 mrishimrcandeyenclave.com
 mskelectronicsfzco.com
@@ -2843,6 +2849,7 @@ scintillating.vip
 scorp251.net
 seaborn-no.com
 secunda.mypi.co
+secure-viewer.vu
 secure.controllers.world
 securedocumenttransferportalpanel.my
 securewebmail.info
@@ -3175,6 +3182,7 @@ uvoz-izvoz-posta-si.bijelise.nl
 uvoz-izvoz-posta-si.dblock-stefan.com
 v2527cxwhd.quicktrustdesign.de
 v3.newsmailservice.de
+v8pddbsiq05i.cswd.org
 vadum.com.ar
 valena.ro
 valetravel.co.uk
