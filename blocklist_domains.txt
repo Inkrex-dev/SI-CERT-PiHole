@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-08 10:35:20 UTC
+# Updated: 2026-12-09 10:46:39 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -501,6 +501,7 @@ bolha.id918278.info
 bolha.id93034154.info
 bolha.id93571.info
 bolha.id94589233.shop
+bolha.lsrzjd.com
 bolha.mm6119.com
 bolha.money-receive2.shop
 bolha.mystatus.shop
@@ -1548,6 +1549,7 @@ guestshold.com
 guestverify13334-booking.com
 guio.sandrinereal.com
 gulf-downstream.com
+gustbelghorms.com
 guweb.info
 gvnpe8qrsfcgm5vg8rlt.sorgen.com.br
 gyhiklmmm.mdmainx.cfd
@@ -1622,6 +1624,7 @@ het.antoniaworld.com
 hfheygfyhfgfg.pescasporta.com
 hhokit.co.uk
 hibuxyukse.brababetjogo.com
+hickorycolonnade.live
 hitro-placilo.com
 hjuyi.us
 hlcauth.com
@@ -2478,6 +2481,32 @@ posljipaket-sl.nuone.shop
 posljipaket-sl.sproge.shop
 posljipaket-sl.temtotal.shop
 posljipaket.me
+poslovni-0p7j-bankanetcom.digitalno-si.com
+poslovni-0v5a-bankanetcom.digitalno-si.com
+poslovni-1i2e-bankanetcom.digitalno-si.com
+poslovni-1k4h-bankanetcom.digitalno-si.com
+poslovni-1l9t-bankanetcom.digitalno-si.com
+poslovni-1z3w-bankanetcom.digitalno-si.com
+poslovni-2n8v-bankanetcom.digitalno-si.com
+poslovni-3f7d-bankanetcom.digitalno-si.com
+poslovni-3k0g-bankanetcom.digitalno-si.com
+poslovni-3l8j-bankanetcom.digitalno-si.com
+poslovni-3o8h-bankanetcom.digitalno-si.com
+poslovni-3u3e-bankanetcom.digitalno-si.com
+poslovni-3v5n-bankanetcom.digitalno-si.com
+poslovni-3z7i-bankanetcom.digitalno-si.com
+poslovni-4p0a-bankanetcom.digitalno-si.com
+poslovni-5b5p-bankanetcom.digitalno-si.com
+poslovni-6s5b-bankanetcom.digitalno-si.com
+poslovni-6z5x-bankanetcom.digitalno-si.com
+poslovni-7c3u-bankanetcom.digitalno-si.com
+poslovni-7c5p-bankanetcom.digitalno-si.com
+poslovni-7g8j-bankanetcom.digitalno-si.com
+poslovni-7h6p-bankanetcom.digitalno-si.com
+poslovni-7u8z-bankanetcom.digitalno-si.com
+poslovni-8f4e-bankanetcom.digitalno-si.com
+poslovni-8m1u-bankanetcom.digitalno-si.com
+poslovni-9o5f-bankanetcom.digitalno-si.com
 poslovni-db.com
 poslovni-o.com
 poslovni24ur.com
