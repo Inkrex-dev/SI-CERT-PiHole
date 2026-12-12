@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-11 14:34:32 UTC
+# Updated: 2026-12-12 14:24:26 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -1133,6 +1133,7 @@ giggedfrog.com
 gilardonispa.top
 gis-raup.click
 gjtgqhgp2tui7ra.zl.ge
+glasvo.com
 globalassociationleclosdunidusa.anspachcomxcxpanies.vu
 gls-connects.com
 gls-delivery.com
