@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-13 12:52:18 UTC
+# Updated: 2026-12-14 13:30:27 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -432,6 +432,7 @@ bolha.brez-skrbi.vip
 bolha.brez.skbri.com
 bolha.brezskby.top
 bolha.brezskrb.ink
+bolha.brezskrb.lat
 bolha.brezskrb.top
 bolha.brezskrbi-verify.cc
 bolha.brezskrbi.cc
@@ -540,6 +541,7 @@ bolha.order-si.com
 bolha.order-slo.com
 bolha.order-verify.click
 bolha.ordered-7639.com
+bolha.orders34982.com
 bolha.ordgmtr811.cfd
 bolha.pay-3d.site
 bolha.pay-3ds.site
@@ -909,6 +911,7 @@ dpd.receive-funds.world
 dpd.receive-funds1.world
 dpd.receive-money.help
 dpd.receivemoney-si.shop
+dpd.si-com.icu
 dpd.si-com.sbs
 dpd.si-com.website
 dpd.si-com.xyz
@@ -1196,6 +1199,7 @@ gls-group.id918471.info
 gls-group.id918491.info
 gls-group.id98265.live
 gls-group.id98759.info
+gls-group.order8823.site
 gls-group.payclick.cfd
 gls-group.supseet.sbs
 gls-groupa.cfd
@@ -2349,6 +2353,7 @@ otp-banka.net
 otp-bankanet.cfd
 otp-cert.com
 otp-db.com
+otp-financno.com
 otp-group.info
 otp-identiteta.com
 otp-kr.com
@@ -3072,6 +3077,7 @@ surl.lt
 sustainablepakistan.org
 sv-management.solarflevoland.nl
 svposta.cfd
+swiftcube.store
 swscd.org
 syncaccess-hag-db.syncronex.com
 syncz.krymaxio.com
