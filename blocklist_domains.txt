@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-18 04:51:05 UTC
+# Updated: 2026-12-19 04:42:28 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -184,6 +184,7 @@ admsdworft.top
 admspuserverification.drr.ac
 adnetsearch.com
 adon.xhn.cl
+adria50.com
 adriatrades.com
 ads-microsoflt.pro
 ads-microsoflt.site
@@ -249,6 +250,7 @@ app.suitedash.com
 app.trueqrcode.com
 app.webform.io
 appcustominvoic-purccesinsmtssm.line.pm
+appzone.adria50.com
 apsis.es
 arbitbay.com
 arbiteex.io
@@ -376,6 +378,7 @@ bnskb.com
 bocwyafty.online
 bohinj-eco-hotel.sbs
 bohinjglasnik.pro
+bohinjzvon.info
 boierafty.us
 bolha-.brzskrb.ink
 bolha-brezskrbi.pro
@@ -734,7 +737,6 @@ commitmentserver.com.autowallis.cam
 confemar.com
 config-add.ososysimbiontes.es
 confirmvault.digital
-connect-it.at
 connectonlines.online
 connexnft.com
 consels-hetzner.com
@@ -939,12 +941,10 @@ e-uprava.govsi.online
 e-uprava.govsi.work
 e.vg
 e09cee6dafa8561d4a28c1c4f97aeb34.allenvale.com.au
-e25040c0c305567e12d0a6ee8ea2197e6d74c5c7.s3.eu-central-3.ionoscloud.com
 e3878bb101057b15705b97a006b454b1.ashokahospital.org
 easistent.prijava.eu
 easyqapark.vu
 easyqdpark.cc
-ebfcd45eb5387229066062d444ca0fd438f13979.s3.eu-central-3.ionoscloud.com
 ebook.ecoletra.com
 eckold.cc
 eco-sadina.shop
@@ -1975,7 +1975,6 @@ mail.bot-radio.com
 mail14.vumar.top
 mail15.jupitar.online
 mail88.exempler.top
-mailbox-settings-update.s3.eu-central-3.ionoscloud.com
 mailbox.njmssx.com
 mailwebmails.com
 main.academy-of-budo-arts.de
@@ -2953,6 +2952,7 @@ si.nlbpay.me
 si.verifierle-badge-bleu.sbs
 siapcuan.my.id
 sichernauthkraft.de
+siefoong.com
 simpecon.com
 siotp1skb.com
 siotpinskb.com
@@ -3393,6 +3393,7 @@ www.bagc.edu.bd
 www.banakanet-nkbm.com
 www.banknown.de
 www.bolha-si.an37482716.com
+www.bttsnaver.com
 www.cdlitalia.it
 www.cloudfileportal.com
 www.collaboratecode.com
