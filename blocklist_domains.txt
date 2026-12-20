@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-19 04:42:28 UTC
+# Updated: 2026-12-20 04:30:45 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -86,6 +86,7 @@
 5th-elementagency.com
 5tvne9bvz6jbues.zl.ge
 5vyzfro.dr6ga.1drywash.space
+65437388.click
 68497.org
 68506.org
 68518.org
@@ -623,6 +624,7 @@ booking.bizimi3.com
 booking.confirmation-id089172.com
 booking.confirmation-id88182.com
 booking.guest-arrival-portal.com
+booking.jenerflayd.com
 bookingguestverify.com
 bookingrm.guestconsole.com
 bookingrm.stayinfodesk.com
@@ -2417,6 +2419,7 @@ otpviiip.com
 otskb.com
 ottonlbp.com
 oud-gereedschap.nl
+ouronet.net.br
 ovationwifi.com
 ovuhbe3ku4jluk7.soundkraft-me.com
 oxx7a3hlbhga.cswd.org
@@ -2901,6 +2904,7 @@ scintillating.vip
 scorp251.net
 seaborn-no.com
 secunda.mypi.co
+secure-docs.vu
 secure-viewer.vu
 secure.controllers.world
 securedocumenttransferportalpanel.my
@@ -3497,6 +3501,7 @@ www.zamek.ilza.pl
 www.zonalshare.com
 wyopz.maildelivered.email
 x-com-login.diamond-flame.com
+x-express.ba-dstava-pik.ink
 x-express.ba-pik-dostavka.sbs
 x-express.bih-delivery.online
 x-express.bih-dostawka.sbs
