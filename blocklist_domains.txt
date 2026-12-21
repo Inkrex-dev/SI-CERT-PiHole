@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-20 04:30:45 UTC
+# Updated: 2026-12-21 04:57:25 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -920,6 +920,7 @@ dpd.receivemoney-si.shop
 dpd.si-com.icu
 dpd.si-com.sbs
 dpd.si-com.website
+dpd.si-com.world
 dpd.si-com.xyz
 dpd.ureceiveu.com
 dpldteam.click
@@ -2402,6 +2403,7 @@ otpbanka-si.help
 otpbanka-si.info
 otpbanka-si.live
 otpbanka-si.online
+otpbanka.biz
 otpbanka.click
 otpbanka.hyrje.co
 otpbanka.hyrje.com
@@ -2796,6 +2798,7 @@ qejepex.cfd
 qepahju.us
 qhawanaresort.com
 qkhx.covalysion.ru
+qr-codes.io
 qrto.org
 qtlzk.co
 qualityk.com
