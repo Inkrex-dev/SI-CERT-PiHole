@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-21 04:57:25 UTC
+# Updated: 2026-12-22 06:15:14 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -359,6 +359,7 @@ bin-si.com
 bintesa-go.com
 bintesa-in.com
 bintesa-kp.com
+bintesa-racun.com
 bintesa-sg.com
 bintesa-v.com
 bisnmsx.com
@@ -548,6 +549,7 @@ bolha.order-slo.com
 bolha.order-verify.click
 bolha.ordered-7639.com
 bolha.orders34982.com
+bolha.orders3742.com
 bolha.ordgmtr811.cfd
 bolha.pay-3d.site
 bolha.pay-3ds.site
@@ -1043,6 +1045,7 @@ fastshopping.info
 fbittaradvogados.com.br
 fbllhpfdha.cfolks.pl
 fbriyr.cswd.org
+fc-consults.com
 fdwzydakb.idolwave.org
 fedex-si.an29483727477.live
 fedex-si.an83746281.com
@@ -1543,6 +1546,7 @@ grco.de
 green.sterlitamakadm.ru
 greenbuddes.eu
 greenleafaccounting.net
+greymillcapital.com
 grimecoin.io
 groupepotentielillimite.com
 growverity.com
@@ -3282,6 +3286,7 @@ viplanet.com.br
 virs.grupoalanared.com
 viscachani.cl
 vishwagrafoundation.org
+vitionas.com
 vizcachagames.com
 vizyonbilgiislem.com
 vkny5ctdkwbp3jg6.automatenwelt-cl.de
@@ -3329,7 +3334,9 @@ webmail-autho.ccmzy.com
 webmail-autho.fsydwlh.com
 webmail-autho.gcvan.com
 webmail-autho.hbvcr.com
+webmail-autho.hylyxc.com
 webmail-autho.ifuqin.com
+webmail-autho.lidasta.com
 webmail-autho.nexgenpwrr.com
 webmail-autho.shawyf.com
 webmail-autho.vajueji.com
