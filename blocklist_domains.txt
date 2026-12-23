@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-22 06:15:14 UTC
+# Updated: 2026-12-23 05:36:58 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -359,6 +359,7 @@ bin-si.com
 bintesa-go.com
 bintesa-in.com
 bintesa-kp.com
+bintesa-prihodnost.com
 bintesa-racun.com
 bintesa-sg.com
 bintesa-v.com
@@ -547,6 +548,7 @@ bolha.order-id9247.shop
 bolha.order-si.com
 bolha.order-slo.com
 bolha.order-verify.click
+bolha.order1129.site
 bolha.ordered-7639.com
 bolha.orders34982.com
 bolha.orders3742.com
@@ -3104,6 +3106,7 @@ svposta.cfd
 swiftcube.store
 swscd.org
 syncaccess-hag-db.syncronex.com
+syncledgerwallet.com
 syncz.krymaxio.com
 syntaxtechs.net
 syntessa.com
