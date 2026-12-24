@@ -1,5 +1,5 @@
 # SI-CERT Phishing URL Blocklist - Domains
-# Updated: 2026-12-23 05:36:58 UTC
+# Updated: 2026-12-24 05:39:46 UTC
 # Source: https://www.cert.si/misp/urls/all.txt
 # Repo: https://github.com/Jan-FCloud/SI-CERT-PiHole
 # This file contains non-popular domains that are entirely blocked
@@ -418,6 +418,7 @@ bolha.3ds-pay.site
 bolha.4093039.info
 bolha.512885.click
 bolha.6352.click
+bolha.8637840983.info
 bolha.961015.click
 bolha.a-receivec.sbs
 bolha.accept-payment8013.click
@@ -444,6 +445,7 @@ bolha.brezskrb.lat
 bolha.brezskrb.top
 bolha.brezskrbi-verify.cc
 bolha.brezskrbi.cc
+bolha.brezskrbi.cfd
 bolha.brezskrbi.com
 bolha.brezskrbi.fit
 bolha.brezskrbi.ink
@@ -1903,6 +1905,7 @@ latinsecurities-uy.com
 lausanne.dk
 lavazemonline.com
 lavilifescience.com
+laweditions.com
 lawlytics.in
 lawyergrowthsummits.com
 lcaoman.com
@@ -2035,6 +2038,7 @@ memberntfx.com
 mercandogmbh.com
 mercator.650euro.online
 merchant.form21476.shop
+merlin67625.softr.app
 messages.experts.vu
 meta-business-help-center-case-100000365258956.on-fleek.app
 meta-instagram-supportcenter.cfd
@@ -2125,6 +2129,7 @@ mountainstatesmdr.com
 mp-impianti.com
 mpazlinares.cl
 mqkpnt.cswd.org
+mrbos88.com
 mrcltda.cl
 mrishimrcandeyenclave.com
 mskelectronicsfzco.com
@@ -3522,6 +3527,7 @@ x-express.bihnadruzba.click
 x-express.dostava-order.me
 x-express.help
 x-express.live
+x-express.top
 xamurmagazine.com
 xcervulaerum.azizidevalopments.com
 xevona.us
@@ -3562,6 +3568,7 @@ zhinchafoods-ftu.mdbgo.io
 zigallerie.store
 zkwmbsqdoa.icu
 znszdruzenje.trenix.nl
+zolametrix.com
 zpr.io
 zpxkid.graceacupunctureclinic.com
 zucowidpy.online
